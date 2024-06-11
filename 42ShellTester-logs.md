@@ -1,4 +1,9 @@
 ## toybox master commit 2c3363f - Mon Jun 3 12:52:28 2024
+
+`$ make defconfig; make menuconfig # and enable pending/toysh`
+
+`$ bash -i ./42ShellTester.sh --reference sh ~/src/toybox/toysh | tee toysh.log`
+
 <pre><font color="#00AF00">.......................................</font><font color="#D70000">x</font><font color="#00AF00">................................</font><font color="#A2734C"><b>~</b></font><font color="#00AF00">..........</font><font color="#D70000">x</font><font color="#00AF00">.</font><font color="#D70000">x</font><font color="#00AF00">......</font><font color="#D70000">x</font><font color="#00AF00">.</font><font color="#D70000">xx</font><font color="#00AF00">..............</font><font color="#D70000">xx</font><font color="#00AF00">......</font><font color="#D70000">xx</font><font color="#00AF00">.........</font><font color="#D70000">xx</font><font color="#00AF00">......</font><font color="#A2734C"><b>~</b></font><font color="#00AF00">.......</font><font color="#D70000">xx</font><font color="#00AF00">....................................</font><font color="#D70000">x</font><font color="#00AF00">.......</font><font color="#D70000">xxxxxxxxxxx</font><font color="#00AF00">.</font><font color="#D70000">x</font><font color="#00AF00">.</font><font color="#D70000">xxxx</font><font color="#00AF00">........................................................</font>
 
 ----------------------------------------------------------------
